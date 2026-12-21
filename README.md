@@ -15,12 +15,12 @@
 
 <div align="left">
 
-  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dfernandezdaw&theme=react)   
+  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=davidfrdev&theme=react)   
   
-  [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dfernandezdaw&hide=Rich+Text+Format&theme=react&layout=compact)](https://github.com/dfernandezdaw/github-readme-stats)  
+  [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=davidfrdev&hide=Rich+Text+Format&theme=react&layout=compact)](https://github.com/anuraghazra/github-readme-stats)  
   
-  [![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=dfernandezdaw&theme=react)](https://git.io/streak-stats)  
+  [![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=davidfrdev&theme=react)](https://git.io/streak-stats)  
   
 </div>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=dfernandezdaw&label=Profile%20views&color=0e75b6&style=flat" alt="dfernandezdaw" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=davidfrdev&label=Profile%20views&color=0e75b6&style=flat" alt="davidfrdev" /> </p>
